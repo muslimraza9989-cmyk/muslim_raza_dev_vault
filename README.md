@@ -144,7 +144,7 @@ Ensure you have the [Flutter SDK](https://docs.flutter.dev/get-started/install) 
 
 2\. Clone the System Files
 
-git clone https://github.com/muslimraza9989-cmyk/muslim\_raza\_dev\_vault.git
+git clone https://github.com/muslimraza9989-cmyk/muslim_raza_dev_vault.git
 
 cd dev\_vault
 
